@@ -63,3 +63,19 @@ footer { display: flex; justify-content: space-between; gap: .5rem 1rem; flex-wr
 #release-highlights { display: grid; gap: .5rem; margin: 0; padding-left: 1.45rem; color: var(--muted); line-height: 1.5; }
 #release-highlights li { padding: .45rem .65rem; border-radius: .4rem; background: #222528; }
 #release-highlights li::marker { color: var(--lime); }
+
+nav a[aria-current="page"] { color: var(--lime); text-decoration: underline; text-underline-offset: .45rem; }
+.home-page .hero { min-height: min(42rem, 75svh); }
+.page-intro { padding-block: clamp(2rem, 6vw, 4.75rem) clamp(1.5rem, 4vw, 3rem); }
+.page-intro h1 { font-size: clamp(2.8rem, 7vw, 5.7rem); text-wrap: balance; }
+.page-intro p:last-child { max-width: 55ch; margin-bottom: 0; font-size: 1.1rem; }
+.release-grid { align-items: start; }
+#actualizaciones, .support-option { border-color: #3e5138; background: linear-gradient(145deg,#202a1f,#191b1e 75%); }
+.support-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.support-option p { margin-bottom: 0; }
+.support-action { margin-top: 1.25rem; }
+@media (max-width: 48rem) {
+  .home-page .hero { min-height: auto; }
+  .support-grid { grid-template-columns: minmax(0, 1fr); }
+  .page-intro h1 br { display: none; }
+}
