@@ -6,8 +6,8 @@
   <meta name="description" content="Descarga Wow-Launcher para Windows y administra tus instancias de Minecraft: Java Edition.">
   <title>Wow-Launcher para Windows</title>
   <link rel="icon" type="image/svg+xml" href="./wow-mark.svg">
-  <link rel="stylesheet" href="./launcher-layout.css">
-  <script type="module" src="./app.js"></script>
+  <link rel="stylesheet" href="./launcher-layout-v3.css">
+  <script type="module" src="./catalog.js"></script>
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -42,7 +42,12 @@
       </section>
       <section class="panel" id="actualizaciones" aria-labelledby="updates-title">
         <h2 id="updates-title">Actualizaciones</h2>
-        <p id="notes-text">Aquí aparecerán las notas de la versión publicada.</p>
+        <div id="release-summary" class="release-summary" hidden>
+          <span id="release-version" class="release-version"></span>
+          <h3>Novedades de la versión</h3>
+          <ul id="release-highlights" hidden></ul>
+        </div>
+        <p id="notes-text">Consultando las notas de la versión…</p>
       </section>
     </div>
     <section class="support panel" id="apoyar" aria-labelledby="support-title">

@@ -25,7 +25,7 @@ jobs:
           node-version: '22'
       - name: Validar JavaScript
         run: |
-          node --check dist/app.js
+          node --check dist/catalog.js
           node --check dist/release.js
           test -s dist/index.html
           test -s dist/launcher.jpg

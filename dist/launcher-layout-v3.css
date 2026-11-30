@@ -55,3 +55,11 @@ footer { display: flex; justify-content: space-between; gap: .5rem 1rem; flex-wr
 .support { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; margin-top: 1rem; background: linear-gradient(115deg, #20281c, #191b1e 68%); }
 .support-copy { flex: 1 1 20rem; }
 .support-copy p { max-width: 63ch; margin-bottom: 0; }
+
+.release-ready { color: var(--lime); font-weight: 700; }
+.release-summary { margin-top: 1rem; }
+.release-version { display: inline-block; padding: .3rem .65rem; border: 1px solid #526d40; border-radius: .45rem; background: #222d1d; color: var(--lime); font-size: .875rem; font-weight: 700; }
+.release-summary h3 { margin: 1rem 0 .65rem; font-size: 1.1rem; }
+#release-highlights { display: grid; gap: .5rem; margin: 0; padding-left: 1.45rem; color: var(--muted); line-height: 1.5; }
+#release-highlights li { padding: .45rem .65rem; border-radius: .4rem; background: #222528; }
+#release-highlights li::marker { color: var(--lime); }
