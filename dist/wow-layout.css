@@ -79,3 +79,7 @@ nav a[aria-current="page"] { color: var(--lime); text-decoration: underline; tex
   .support-grid { grid-template-columns: minmax(0, 1fr); }
   .page-intro h1 br { display: none; }
 }
+
+.home-support { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem 2rem; }
+.home-support > div:first-child { flex: 1 1 24rem; }
+.home-support .support-action { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 0; }
