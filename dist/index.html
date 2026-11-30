@@ -5,20 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Descarga Wow-Launcher para Windows y administra tus instancias de Minecraft: Java Edition.">
   <title>Wow-Launcher para Windows</title>
-  <link rel="stylesheet" href="./style.css">
+  <link rel="icon" type="image/svg+xml" href="./wow-mark.svg">
+  <link rel="stylesheet" href="./launcher-layout.css">
   <script type="module" src="./app.js"></script>
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
   <header class="top shell">
-    <a class="brand" href="./"><span aria-hidden="true">W</span> Wow-Launcher</a>
+    <a class="brand" href="./"><img src="./wow-mark.svg" alt="" width="38" height="38"> Wow-Launcher</a>
     <nav aria-label="Navegación principal">
       <a href="#descargas">Descargas</a>
       <a href="#actualizaciones">Actualizaciones</a>
-      <a href="https://dc.wowleito.fun">Discord</a>
+      <a href="#apoyar">Apoyar</a>
     </nav>
   </header>
-  <main id="contenido" class="shell">
+  <main id="contenido" class="shell" tabindex="-1">
     <section class="hero" aria-labelledby="titulo">
       <div>
         <p class="platform">Windows · Minecraft Java Edition</p>
@@ -44,10 +45,17 @@
         <p id="notes-text">Aquí aparecerán las notas de la versión publicada.</p>
       </section>
     </div>
+    <section class="support panel" id="apoyar" aria-labelledby="support-title">
+      <div class="support-copy">
+        <h2 id="support-title">Apoya a WowLeito</h2>
+        <p>Si quieres contribuir al servidor MC-WowLeito o al desarrollo del launcher, pregúntanos por las opciones de donación en nuestro Discord oficial. Tu apoyo es voluntario.</p>
+      </div>
+      <a class="button secondary" href="https://dc.wowleito.fun">Consultar en Discord</a>
+    </section>
   </main>
   <footer class="shell">
     <span>Wow-Launcher · WowLeito</span>
-    <span>Proyecto independiente basado en Prism Launcher.</span>
+    <span>Proyecto independiente basado en Prism Launcher. · <a href="https://dc.wowleito.fun">Discord</a></span>
   </footer>
 </body>
 </html>
