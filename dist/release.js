@@ -4,6 +4,8 @@ const labels = {
   "x64-portable": "Windows x64 · Portátil",
   "x86-setup": "Windows x86 · Instalador",
   "x86-portable": "Windows x86 · Portátil",
+  "linux-portable": "Linux x64 · Portátil",
+  "linux-appimage": "Linux x64 · AppImage",
   source: "Código fuente",
 };
 
