@@ -1,0 +1,35 @@
+name: Publicar web del launcher
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['dist/**', '.github/workflows/pages.yml']
+permissions:
+  contents: read
+concurrency:
+  group: pages-wow-launcher
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || vars.PAGES_AUTO_DEPLOY == 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - name: Validar JavaScript
+        run: |
+          node --check dist/app.js
+          node --check dist/release.js
+          test -s dist/index.html
+          test -s dist/launcher.jpg
+      - name: Publicar en el proyecto existente
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: npx --yes wrangler@4.169.1 pages deploy dist --project-name=wow-launcher --branch=main

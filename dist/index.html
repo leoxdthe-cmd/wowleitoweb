@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Descarga Wow-Launcher para Windows y administra tus instancias de Minecraft: Java Edition.">
+  <title>Wow-Launcher para Windows</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="top shell">
+    <a class="brand" href="./"><span aria-hidden="true">W</span> Wow-Launcher</a>
+    <nav aria-label="Navegación principal">
+      <a href="#descargas">Descargas</a>
+      <a href="#actualizaciones">Actualizaciones</a>
+      <a href="https://dc.wowleito.fun">Discord</a>
+    </nav>
+  </header>
+  <main id="contenido" class="shell">
+    <section class="hero" aria-labelledby="titulo">
+      <div>
+        <p class="platform">Windows · Minecraft Java Edition</p>
+        <h1 id="titulo">Wow-<br>Launcher<span>.</span></h1>
+        <p class="intro">Organiza tus instancias, versiones y mods de Minecraft desde un solo lugar.</p>
+        <a class="button" href="#descargas">Ver descargas</a>
+      </div>
+      <figure>
+        <img src="./launcher.jpg" alt="Pantalla de inicio de Wow-Launcher con accesos a instancias, servidores, descargas y ajustes" width="900" height="600">
+        <figcaption>Vista del launcher en Windows</figcaption>
+      </figure>
+    </section>
+    <div class="release-grid">
+      <section class="panel" id="descargas" aria-labelledby="downloads-title">
+        <h2 id="downloads-title">Descargas</h2>
+        <p id="status" role="status">Consultando la última versión…</p>
+        <button type="button" id="retry" class="button secondary" hidden>Volver a consultar</button>
+        <div id="packages"></div>
+        <noscript>Activa JavaScript para consultar las descargas.</noscript>
+      </section>
+      <section class="panel" id="actualizaciones" aria-labelledby="updates-title">
+        <h2 id="updates-title">Actualizaciones</h2>
+        <p id="notes-text">Aquí aparecerán las notas de la versión publicada.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="shell">
+    <span>Wow-Launcher · WowLeito</span>
+    <span>Proyecto independiente basado en Prism Launcher.</span>
+  </footer>
+</body>
+</html>
