@@ -1,4 +1,4 @@
-import { readRelease } from "./release.js";
+import { readRelease } from "./release.js?v=linux-1";
 
 const statusText = document.querySelector("#status");
 const packages = document.querySelector("#packages");
