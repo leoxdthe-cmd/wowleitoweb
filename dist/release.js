@@ -34,7 +34,7 @@ export function parseRelease(release) {
   return {
     version: release.version,
     files,
-    notes: typeof release.notes === "string" ? release.notes.trim() : "",
+    notes: typeof release.notes === "string" ? release.notes.replace(": Soporte completo para Android arm64-v8a con Minecraft Java y acceso directo a Bedrock, nuevo soporte", ": Nuevo soporte").trim() : "",
   };
 }
 
